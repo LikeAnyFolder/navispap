@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#15111c">
+  <title>Hasta el fin · Una Navidad para ti</title>
+  <link rel="stylesheet" href="diario.css">
+</head>
+<body>
+  <header class="masthead"><a class="identity" href="#portada"><span class="seal">✦</span><span>Hasta el fin<small>UN REGALO DE NAVIDAD</small></span></a><div class="transport" id="transport" role="group" aria-label="Controles de música"><button id="previousTrack" aria-label="Canción anterior">‹</button><button id="musicToggle" class="transportMain" aria-label="Pausar música">Ⅱ</button><button id="nextTrack" aria-label="Canción siguiente">›</button></div></header>
+  <audio id="player" autoplay preload="auto"></audio>
+  <main>
+    <section id="portada" class="page">
+      <div class="hero">
+        <div class="heroCopy"><div class="eyebrow"><span></span> EDICIÓN DE NAVIDAD</div><h1>Hasta el fin<span>.</span></h1><p class="heroSub">Un regalo para la persona con quien quiero seguir eligiendo el camino.</p><button class="goldButton" id="firstLetter">Abrir la primera carta <b>↗</b></button></div>
+        <div class="heroArt" role="img" aria-label="Una carretera nocturna atraviesa montañas bajo la luna"></div>
+        <button id="secretStar" class="secretStar" aria-label="Descubrir la estrella escondida">✦</button>
+        <div class="heroCaption"><span>01 / 05</span><span>UNA NOCHE PARA NOSOTROS</span></div>
+      </div>
+      <div class="musicRibbon"><span class="record" aria-hidden="true">✦</span><div><small id="trackNumber">BANDA SONORA · 01 / 07</small><strong id="trackTitle">Un amor violento</strong><span id="trackArtist">Los Tres</span></div>
+      </div>
+      <p id="trackStatus" class="trackStatus" role="status" hidden></p>
+      <div class="sectionHead"><div><div class="eyebrow"><span></span> EXPLORA EL REGALO</div><h2>Elige dónde empezar</h2></div></div>
+      <div id="collections" class="collectionGrid"></div>
+      <div class="quoteStrip"><span class="quoteMark">“</span><div><p>Dejo que mis palabras lleguen<br>hasta donde hoy no alcanzan mis manos.</p><small>De «La distancia» · Nuestros poemas</small></div></div>
+    </section>
+    <section id="cartas" class="page" hidden><div class="eyebrow"><span></span> 01 · PARA TI</div><h1 class="pageTitle">Cartas de amor</h1><p class="lead">Hay cosas que quiero decirte despacio. Abre cada sobre cuando tengas ganas de leerlo.</p><div id="letterGrid" class="letterGrid"></div></section>
+    <section id="historia" class="page" hidden><div class="eyebrow"><span></span> 02 · PARA NOSOTROS</div><h1 class="pageTitle">Entre tú y yo</h1><p class="lead">Pequeñas preguntas para jugar juntos. Elige lo que más te guste y descubre qué respondió tu amor.</p>
+      <div class="reading coupleIntro"><h2>Un juego para los dos ♡</h2><p>1. Elige una respuesta tocándola.<br>2. Lee la respuesta de tu pareja cuando aparezca.<br>3. Invítala con un enlace para jugar en la misma sala.</p>
+        <button id="invitePartner" class="goldButton" hidden>Invitar a mi amor ↗</button>
+        <input id="inviteLink" aria-label="Enlace para compartir" readonly hidden>
+        <p id="roomStatus" role="status" aria-live="polite"></p>
+      </div><div id="togetherList"></div></section>
+    <section id="poesia" class="page" hidden><div class="eyebrow"><span></span> 03 · LECTURAS</div><h1 class="pageTitle">Poesía para ti</h1><p class="lead">Diez poemas originales escritos desde mi voz para ti.</p><div id="poemGrid" class="letterGrid"></div></section>
+    <section id="quiz" class="page" hidden><div class="eyebrow"><span></span> 04 · JUEGOS</div><h1 class="pageTitle">El concurso</h1><p class="lead">Preguntas con respuestas explicadas. Elige tu categoría y pon a prueba lo que sabes. Las categorías de la serie incluyen spoilers de la temporada elegida.</p>
+      <div class="quizSetup"><label for="topic">Categoría</label><select id="topic"><option value="urbano">Urbano chileno</option><option value="chile">Música chilena de todos los géneros</option><optgroup label="The End of the F***ing World · contiene spoilers"><option value="end1">Temporada 1</option><option value="end2">Temporada 2</option><option value="endall">Ambas temporadas</option></optgroup></select><div class="actions"><button id="startQuiz" class="goldButton">Jugar</button><button id="dailyQuiz" class="outline">Reto diario</button></div></div>
+      <div class="reading"><div class="eyebrow"><span></span> ESPECIAL DE LA SERIE</div><h2>The End of the F***ing World</h2><p>32 preguntas sobre James, Alyssa y Bonnie. Elige una temporada para jugar sin descubrir lo que pasa en la siguiente. Cada respuesta incluye una explicación. Hay spoilers de la temporada elegida.</p><div class="actions"><button class="outline" data-series-quiz="end1">Temporada 1</button><button class="outline" data-series-quiz="end2">Temporada 2</button><button class="goldButton" data-series-quiz="endall">Ambas temporadas</button></div></div>
+      <div id="quizPlay" class="reading" hidden><div id="quizProgress" class="eyebrow"></div><h2 id="quizQuestion"></h2><div id="quizOptions"></div><p id="quizFeedback" role="status"></p><button id="quizNext" class="goldButton" hidden>Siguiente →</button></div>
+    </section>
+    <section id="futuro" class="page" hidden><div class="eyebrow"><span></span> 05 · DESPUÉS DE ESTA NOCHE</div><h1 class="pageTitle">Nuestro próximo capítulo</h1><p class="lead">Un lugar para imaginar lo que viene y guardar una promesa en tu dispositivo.</p><div class="reading"><h2>Una tarde imaginada</h2><p>Por un momento, el camino termina en una casa con las luces encendidas. ¿Qué hacemos al llegar?</p><div id="branchChoices"></div><p id="branchResult" role="status"></p></div><div class="reading"><h2>Cuando podamos vernos</h2><p>Imagina una tarde sin llamadas que se cortan. ¿Qué te gustaría hacer juntos?</p><form id="promiseForm"><label for="promise">Tu plan</label><textarea id="promise" maxlength="500" required placeholder="Escribe aquí tu idea…"></textarea><button class="goldButton">Guardar plan</button></form><p id="promiseStatus" role="status"></p></div><div class="reading"><h2>Una última carta</h2><p>Esta carta siempre estará aquí para cuando quieras volver.</p><button class="outline" id="finalLetter">Abrir carta final ↗</button></div></section>
+  </main>
+  <nav class="bottomNav" aria-label="Navegación"><button data-page="portada">✦<small>Inicio</small></button><button data-page="cartas">✉<small>Cartas</small></button><button data-page="historia">♡<small>Nosotros</small></button><button data-page="poesia">❧<small>Poesía</small></button><button data-page="quiz">✧<small>Quiz</small></button><button data-page="futuro">◇<small>Futuro</small></button></nav>
+  <dialog id="reader" aria-label="Lectura"><button id="closeReader" class="close" aria-label="Cerrar lectura">×</button><div id="readerContent"></div></dialog>
+  <script src="contenido.js"></script><script src="amor.js"></script><script src="cartas.js"></script><script src="diario.js"></script><script src="escena.js"></script>
+</body>
+</html>
