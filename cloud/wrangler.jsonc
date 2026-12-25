@@ -1,0 +1,12 @@
+{
+  "name": "hasta-el-fin-sala",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-24",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hasta-el-fin",
+      "database_id": "REEMPLAZAR_CON_ID_DE_D1"
+    }
+  ]
+}
